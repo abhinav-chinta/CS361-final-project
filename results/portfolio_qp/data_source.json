@@ -1,0 +1,8 @@
+{
+  "source": "ken_french_48_industry_monthly",
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/48_Industry_Portfolios_CSV.zip",
+  "start_date": "1926-07-01",
+  "end_date": "2026-03-01",
+  "n_months": 1197,
+  "n_assets": 48
+}

@@ -1,0 +1,16 @@
+{
+  "output_dir": "results/controlled_cnn_optimizer",
+  "seeds": "0,1,2,3,4",
+  "optimizers": "adam,adamw,sgd,rmsprop",
+  "epochs": 12,
+  "channels_list": "1,32,64",
+  "hidden_list": "128",
+  "dropout_prob": 0.2,
+  "val_fraction": 0.1,
+  "train_subset_size": null,
+  "test_subset_size": null,
+  "batch_size": 128,
+  "num_shards": 2,
+  "shard_index": 0,
+  "aggregate_only": false
+}

@@ -1,0 +1,9 @@
+{
+  "output_dir": "results/qn_mlp_bfgs_lbfgs",
+  "profile": "full",
+  "seeds": "0,1,2",
+  "device": "cuda",
+  "num_shards": 2,
+  "shard_index": 1,
+  "aggregate_only": false
+}

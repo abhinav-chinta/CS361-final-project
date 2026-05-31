@@ -1,0 +1,5 @@
+{
+  "profile": "full",
+  "num_shards": 2,
+  "created_by": "proposal_experiments/nn_optimizer_comparison.py"
+}

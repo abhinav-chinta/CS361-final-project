@@ -1,0 +1,50 @@
+{
+  "started_at": "2026-05-26T21:41:50.684699+00:00",
+  "finished_at": "2026-05-26T21:56:06.522702+00:00",
+  "candidate_pool_size": 69120,
+  "feasible_pool_size": 14080,
+  "constraint_quantile": 0.2,
+  "constraint_threshold": 17780345856.0,
+  "max_evals": 32,
+  "n_init": 8,
+  "repeats": 6,
+  "policies": [
+    "random",
+    "feasible_random",
+    "ei",
+    "constrained_ei",
+    "ei_per_cost"
+  ],
+  "num_unique_fresh_evaluations": 721,
+  "best_feasible_fresh_evaluation": {
+    "policy": "ei",
+    "repeat": 5,
+    "candidate_id": 1469,
+    "val_accuracy": 0.8524390243902439,
+    "test_accuracy": 0.82568359375,
+    "val_loss": 0.4331376192046375,
+    "test_loss": 0.48381928261369467,
+    "pretrain_estimated_train_flops": 13150335744.0,
+    "estimated_train_flops": 13150335744.0,
+    "wall_clock_sec": 1.0510992449708283,
+    "lr": 0.01,
+    "epochs": 3,
+    "dropout_prob": 0.2,
+    "optimizer_name": "adamw",
+    "optimizer_params": {
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "weight_decay": 0.0001
+    },
+    "scheduler_name": "none",
+    "scheduler_params": {},
+    "channels_list": [
+      1,
+      8
+    ],
+    "hidden_list": [
+      128
+    ],
+    "label": "lr=1.00e-02 ep=3 drop=0.20 ws=0.50 opt=adamw wd=1.0e-04 sch=none ch=[1, 8] hid=[128]"
+  }
+}

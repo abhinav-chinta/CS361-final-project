@@ -1,0 +1,14 @@
+{
+  "input": "results/bo_large_scale_run_01/trials.jsonl",
+  "output_dir": "results/bo_topk_finalist_retraining",
+  "top_k": 8,
+  "seeds": "10,11,12",
+  "epochs": 20,
+  "val_fraction": 0.1,
+  "train_subset_size": null,
+  "test_subset_size": null,
+  "batch_size": 128,
+  "num_shards": 2,
+  "shard_index": 1,
+  "aggregate_only": false
+}

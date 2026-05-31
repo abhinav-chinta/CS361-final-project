@@ -1,0 +1,38 @@
+[
+  {
+    "constraint_label": "q20",
+    "path": "results/full_online_constrained_bo_q20",
+    "constraint_quantile": 0.2,
+    "constraint_threshold": 260517888000.0,
+    "candidate_pool_size": 69120,
+    "feasible_pool_size": 14080,
+    "max_evals": 24,
+    "n_init": 6,
+    "repeats": 4,
+    "num_unique_fresh_evaluations": 377
+  },
+  {
+    "constraint_label": "q50",
+    "path": "results/full_online_constrained_bo_q50",
+    "constraint_quantile": 0.5,
+    "constraint_threshold": 755241984000.0,
+    "candidate_pool_size": 69120,
+    "feasible_pool_size": 34560,
+    "max_evals": 24,
+    "n_init": 6,
+    "repeats": 4,
+    "num_unique_fresh_evaluations": 315
+  },
+  {
+    "constraint_label": "q75",
+    "path": "results/full_online_constrained_bo_q75",
+    "constraint_quantile": 0.75,
+    "constraint_threshold": 1663842816000.0,
+    "candidate_pool_size": 69120,
+    "feasible_pool_size": 51840,
+    "max_evals": 24,
+    "n_init": 6,
+    "repeats": 4,
+    "num_unique_fresh_evaluations": 334
+  }
+]

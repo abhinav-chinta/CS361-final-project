@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-05-29T00:14:28.583292+00:00",
+  "finished_at": "2026-05-29T01:21:16.360261+00:00",
+  "candidate_pool_size": 69120,
+  "feasible_pool_size": 51840,
+  "constraint_quantile": 0.75,
+  "constraint_threshold": 1663842816000.0,
+  "max_evals": 24,
+  "n_init": 6,
+  "repeats": 4,
+  "policies": [
+    "random",
+    "feasible_random",
+    "ei",
+    "constrained_ei",
+    "ei_per_cost"
+  ],
+  "num_unique_fresh_evaluations": 334,
+  "best_feasible_fresh_evaluation": {
+    "policy": "ei",
+    "repeat": 0,
+    "candidate_id": 45081,
+    "val_accuracy": 0.90775,
+    "test_accuracy": 0.8975,
+    "val_loss": 0.25656267964839935,
+    "test_loss": 0.275910235452652,
+    "pretrain_estimated_train_flops": 1537201152000.0,
+    "estimated_train_flops": 1537201152000.0,
+    "wall_clock_sec": 15.530493594007567,
+    "lr": 0.0001333521432163324,
+    "epochs": 3,
+    "dropout_prob": 0.0,
+    "optimizer_name": "rmsprop",
+    "optimizer_params": {
+      "momentum": 0.9,
+      "alpha": 0.99,
+      "weight_decay": 0.0001
+    },
+    "scheduler_name": "exp",
+    "scheduler_params": {
+      "gamma": 0.95
+    },
+    "channels_list": [
+      1,
+      24
+    ],
+    "hidden_list": [
+      384,
+      192
+    ],
+    "label": "lr=1.33e-04 ep=3 drop=0.00 ws=0.75 opt=rmsprop wd=1.0e-04 sch=exp ch=[1, 24] hid=[384, 192]"
+  }
+}

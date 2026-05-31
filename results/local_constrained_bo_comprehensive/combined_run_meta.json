@@ -1,0 +1,26 @@
+[
+  {
+    "constraint_label": "q20",
+    "path": "results/local_constrained_bo_q20",
+    "constraint_quantile": 0.2,
+    "constraint_threshold": 17780345856.0,
+    "candidate_pool_size": 69120,
+    "feasible_pool_size": 14080,
+    "max_evals": 32,
+    "n_init": 8,
+    "repeats": 6,
+    "num_unique_fresh_evaluations": 721
+  },
+  {
+    "constraint_label": "q50",
+    "path": "results/local_constrained_bo_q50",
+    "constraint_quantile": 0.5,
+    "constraint_threshold": 51545265408.0,
+    "candidate_pool_size": 69120,
+    "feasible_pool_size": 34560,
+    "max_evals": 32,
+    "n_init": 8,
+    "repeats": 6,
+    "num_unique_fresh_evaluations": 671
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "input": "results/bo_large_scale_run_01/trials.jsonl",
+  "output_dir": "results/constrained_bo_replay",
+  "num_trials": 500,
+  "max_evals": 80,
+  "n_init": 16,
+  "repeats": 48,
+  "policies": [
+    "random",
+    "feasible_random",
+    "ei",
+    "constrained_ei",
+    "ei_per_cost"
+  ],
+  "constraints": [
+    {
+      "name": "flops_q25",
+      "label": "FLOPs <= q25",
+      "quantile": 0.25,
+      "threshold": 3409827840000.0
+    },
+    {
+      "name": "flops_q50",
+      "label": "FLOPs <= q50",
+      "quantile": 0.5,
+      "threshold": 4277670912000.0
+    },
+    {
+      "name": "flops_q75",
+      "label": "FLOPs <= q75",
+      "quantile": 0.75,
+      "threshold": 12598861824000.0
+    }
+  ],
+  "best_overall": {
+    "candidate_id": 107695,
+    "val_accuracy": 0.923,
+    "test_accuracy": 0.9212,
+    "estimated_train_flops": 8027983872000.0,
+    "param_count": 2903626
+  }
+}

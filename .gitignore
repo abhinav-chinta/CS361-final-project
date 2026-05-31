@@ -1,0 +1,50 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS/editor metadata
+.DS_Store
+*.swp
+
+# Downloaded datasets and experiment tracking output
+data/
+QN_methods/data/
+wandb/
+
+# Writing and paper artifacts excluded from the code/experiments submission
+*.md
+*.pdf
+*.tex
+*.bib
+*.bst
+*.cls
+README.md
+QN_methods/readme.md
+paper_latex/
+final_report.pdf
+proposal.pdf
+BO_EXPERIMENT_SUMMARY.md
+BO_SEARCH_SPACE_EXPLANATION.md
+CONSTRAINED_OPTIMIZATION_EXPERIMENTS.md
+PROPOSAL_EXPERIMENT_COMPLETION_REPORT.md
+
+# Runtime logs and large local checkpoints
+*.log
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# LaTeX build products. Keep source .tex/.bib, figures, and final PDFs.
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
